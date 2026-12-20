@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "repo": "awesome-os/wordpress-ecosystem",
+  "triplet": "0.0.0-t7b6ae60d.5d0c1227.871c2886.0",
+  "legacyTag": "v11-wp-wasi-latest",
+  "commit": "dec0709673354fc07c1b6426a7dde8387cf1da7e"
+}

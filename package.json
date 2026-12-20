@@ -1,6 +1,6 @@
 {
   "name": "@awesome-os/wordpress-ecosystem",
-  "version": "1.0.0",
+  "version": "0.0.0-t7b6ae60d.5d0c1227.871c2886.0",
   "description": "Sovereign WordPress, WordPress-JS, @wp/env PHP-WASI & Gutenberg Block Compiler Monorepo over Holo v11 CAS",
   "license": "MIT",
   "type": "module",
